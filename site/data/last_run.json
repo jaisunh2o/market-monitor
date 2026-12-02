@@ -1,19 +1,19 @@
 {
  "files": {
   "daily_markets.json": {
-   "rows": 16450,
-   "new_rows": 0,
-   "latest": "2026-11-25"
+   "rows": 16452,
+   "new_rows": 2,
+   "latest": "2026-11-30"
   },
   "monthly_markets.json": {
    "rows": 251,
-   "new_rows": 1,
+   "new_rows": 0,
    "latest": "2026-11"
   },
   "vix_daily.json": {
-   "rows": 2776,
-   "new_rows": 0,
-   "latest": "2026-11-27"
+   "rows": 2777,
+   "new_rows": 1,
+   "latest": "2026-11-30"
   },
   "fx_daily.json": {
    "rows": 2841,
@@ -21,14 +21,14 @@
    "latest": "2026-11-20"
   },
   "watch_monthly.json": {
-   "rows": 333,
-   "new_rows": 0,
-   "latest": "2026-09"
+   "rows": 334,
+   "new_rows": 1,
+   "latest": "2026-10"
   },
   "metals_daily.json": {
-   "rows": 56,
+   "rows": 58,
    "new_rows": 2,
-   "latest": "2026-11-30"
+   "latest": "2026-12-02"
   }
  },
  "notes": [
@@ -39,5 +39,5 @@
  "failures": [
   "rates_h15: RuntimeError: no rows parsed from the H.15 page"
  ],
- "ran_at": "2026-11-30T19:36:33Z"
+ "ran_at": "2026-12-02T03:18:45Z"
 }
