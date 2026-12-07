@@ -6,13 +6,13 @@
    "latest": "2026-12-03"
   },
   "monthly_markets.json": {
-   "rows": 251,
-   "new_rows": 0,
-   "latest": "2026-11"
+   "rows": 252,
+   "new_rows": 1,
+   "latest": "2026-12"
   },
   "vix_daily.json": {
    "rows": 2781,
-   "new_rows": 1,
+   "new_rows": 0,
    "latest": "2026-12-04"
   },
   "fx_daily.json": {
@@ -24,11 +24,6 @@
    "rows": 334,
    "new_rows": 0,
    "latest": "2026-10"
-  },
-  "metals_daily.json": {
-   "rows": 60,
-   "new_rows": 0,
-   "latest": "2026-12-04"
   }
  },
  "notes": [
@@ -37,7 +32,8 @@
   "rates_h15: FRED failed (UnicodeDecodeError); trying the H.15 page"
  ],
  "failures": [
+  "metals: HTTPError: HTTP Error 410: Gone",
   "rates_h15: RuntimeError: no rows parsed from the H.15 page"
  ],
- "ran_at": "2026-12-06T15:52:47Z"
+ "ran_at": "2026-12-07T20:01:28Z"
 }
