@@ -1,9 +1,9 @@
 {
  "files": {
   "daily_markets.json": {
-   "rows": 16457,
-   "new_rows": 1,
-   "latest": "2026-12-04"
+   "rows": 16459,
+   "new_rows": 2,
+   "latest": "2026-12-08"
   },
   "monthly_markets.json": {
    "rows": 252,
@@ -11,14 +11,14 @@
    "latest": "2026-12"
   },
   "vix_daily.json": {
-   "rows": 2782,
+   "rows": 2783,
    "new_rows": 1,
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   "fx_daily.json": {
-   "rows": 2842,
-   "new_rows": 0,
-   "latest": "2026-11-23"
+   "rows": 2851,
+   "new_rows": 9,
+   "latest": "2026-12-04"
   },
   "watch_monthly.json": {
    "rows": 334,
@@ -35,5 +35,5 @@
   "metals: HTTPError: HTTP Error 410: Gone",
   "rates_h15: RuntimeError: no rows parsed from the H.15 page"
  ],
- "ran_at": "2026-12-08T18:55:12Z"
+ "ran_at": "2026-12-09T21:30:09Z"
 }
