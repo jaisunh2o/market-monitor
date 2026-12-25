@@ -1,9 +1,9 @@
 {
  "files": {
   "daily_markets.json": {
-   "rows": 16470,
+   "rows": 16471,
    "new_rows": 1,
-   "latest": "2026-12-23"
+   "latest": "2026-12-24"
   },
   "monthly_markets.json": {
    "rows": 252,
@@ -11,9 +11,9 @@
    "latest": "2026-12"
   },
   "vix_daily.json": {
-   "rows": 2794,
+   "rows": 2795,
    "new_rows": 1,
-   "latest": "2026-12-23"
+   "latest": "2026-12-24"
   },
   "fx_daily.json": {
    "rows": 2861,
@@ -28,13 +28,13 @@
  },
  "notes": [
   "daily_markets: FRED unreachable (TimeoutError)",
-  "daily_markets: Treasury yields applied (36 days)",
-  "vix: CBOE history applied (2794 days)",
+  "daily_markets: Treasury yields applied (37 days)",
+  "vix: CBOE history applied (2795 days)",
   "rates_h15: FRED failed (RuntimeError); trying the H.15 page"
  ],
  "failures": [
   "metals: HTTPError: HTTP Error 410: Gone",
   "rates_h15: RuntimeError: no rows parsed from the H.15 page"
  ],
- "ran_at": "2026-12-24T14:13:09Z"
+ "ran_at": "2026-12-25T14:10:20Z"
 }
