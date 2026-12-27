@@ -1,22 +1,21 @@
 {
  "files": {
-  "vix_daily.json": {
-   "rows": 2795,
+  "fx_daily.json": {
+   "rows": 2861,
    "new_rows": 0,
-   "latest": "2026-12-24"
+   "latest": "2026-12-18"
   }
  },
  "notes": [
-  "vix: CBOE history applied (2795 days)",
-  "rates_h15: FRED failed (RuntimeError); trying the H.15 page"
+  "rates_h15: FRED failed (TimeoutError); trying the H.15 page"
  ],
  "failures": [
   "daily_markets: HTTPError: HTTP Error 503: Backend.max_conn reached",
   "monthly_markets: HTTPError: HTTP Error 503: Backend.max_conn reached",
-  "fx: HTTPError: HTTP Error 503: Backend.max_conn reached",
+  "vix: HTTPError: HTTP Error 503: Backend.max_conn reached",
   "watch: HTTPError: HTTP Error 503: Backend.max_conn reached",
   "metals: HTTPError: HTTP Error 410: Gone",
   "rates_h15: RuntimeError: no rows parsed from the H.15 page"
  ],
- "ran_at": "2026-12-26T13:35:34Z"
+ "ran_at": "2026-12-27T13:48:10Z"
 }
