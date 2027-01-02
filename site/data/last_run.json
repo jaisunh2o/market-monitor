@@ -12,7 +12,7 @@
   },
   "vix_daily.json": {
    "rows": 2799,
-   "new_rows": 1,
+   "new_rows": 0,
    "latest": "2026-12-31"
   },
   "fx_daily.json": {
@@ -36,5 +36,5 @@
   "metals: HTTPError: HTTP Error 410: Gone",
   "rates_h15: RuntimeError: no rows parsed from the H.15 page"
  ],
- "ran_at": "2027-01-01T15:14:06Z"
+ "ran_at": "2027-01-02T13:57:50Z"
 }
